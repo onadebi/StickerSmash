@@ -5,7 +5,7 @@ export default function AboutScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>About screen UI</Text>
-       <Link href={'/'} style={styles.links}>Go to Home Screen</Link>
+       <Link href={{pathname:'/'}} style={styles.links}>Go to Home Screen</Link>
     </View>
   );
 }
